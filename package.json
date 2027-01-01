@@ -1,0 +1,10 @@
+{
+  "name": "readverba-importer",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "jsdom": "29.1.1",
+    "pg": "8.23.1",
+    "sharp": "0.35.5"
+  }
+}
